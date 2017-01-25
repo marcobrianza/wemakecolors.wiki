@@ -1,2 +1,2 @@
-Welcome to the wemakecolors wiki!
+Welcome to the **We Make Colors** wiki!
 we will update soon
